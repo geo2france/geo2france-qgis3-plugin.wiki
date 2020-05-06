@@ -11,3 +11,5 @@
 ### Ajout de plusieurs couches en même temps 
 
 ### Définir un extent dans le fichier de config par couche
+
+## Vérifier intégration de flux WMTS
