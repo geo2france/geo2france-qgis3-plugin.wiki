@@ -13,3 +13,5 @@
 ### Définir un extent dans le fichier de config par couche
 
 ### Vérifier intégration de flux WMTS
+
+### signaler par un #tag #Nouveau une couche ajoutée à l'arborescence
