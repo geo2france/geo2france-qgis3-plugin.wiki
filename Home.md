@@ -15,3 +15,5 @@
 ### Vérifier intégration de flux WMTS
 
 ### signaler par un #tag #Nouveau une couche ajoutée à l'arborescence
+
+### permettre d'accéder à une couche "protégée" par authentification dans georchestra
